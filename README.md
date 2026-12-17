@@ -148,6 +148,12 @@ https://yourcrush.ai/blog/ai-character-creator
 
 Practical breakdown of how fields such as description, backstory, greeting, personality traits, speaking style, memories and behavior settings contribute differently to a persistent AI character.
 
+### Testing a Roleplay Character Definition
+
+https://characteraibots.com/blog/how-to-create-character-ai-bot
+
+A hands-on guide to writing example dialogue and testing a definition in fresh chats. Its test cases include a user leaving the scene, asking about backstory, or introducing a second character.
+
 ### Original Character Template
 
 https://yourcrush.ai/blog/oc-template
